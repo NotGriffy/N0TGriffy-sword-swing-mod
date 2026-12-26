@@ -1,0 +1,12 @@
+{
+  "category.notgriffy_swing": "NotGriffy Sword Swing",
+  "key.notgriffy_swing.open": "Open settings",
+  "notgriffy_swing.title": "NotGriffy Sword Swing",
+  "notgriffy_swing.enabled": "Animation: ON",
+  "notgriffy_swing.disabled": "Animation: OFF",
+  "notgriffy_swing.speed": "Swing speed: %s%%",
+  "notgriffy_swing.preview": "Preview swing",
+  "notgriffy_swing.reset": "Reset to default",
+  "notgriffy_swing.close": "Close",
+  "notgriffy_swing.live": "Live preview"
+}

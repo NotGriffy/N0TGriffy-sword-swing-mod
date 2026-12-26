@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "notgriffy_swing",
+  "version": "${version}",
+  "name": "NotGriffy Sword Swing",
+  "description": "Client-side control over the first-person sword swing speed, with a live 3D preview.",
+  "authors": ["NotGriffy"],
+  "license": "All-Rights-Reserved",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.notgriffy.swordswing.SwordSwingClient"],
+    "modmenu": ["dev.notgriffy.swordswing.ModMenuIntegration"]
+  },
+  "mixins": ["notgriffy_swing.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": ">=1.21 <=1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "suggests": { "modmenu": "*" }
+}
