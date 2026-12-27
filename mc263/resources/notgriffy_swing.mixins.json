@@ -1,0 +1,11 @@
+{
+  "required": true,
+  "package": "dev.notgriffy.swordswing.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "HandRendererMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
